@@ -7,6 +7,7 @@
   <meta name="description" content="Cardápio digital do Panelinha Carioca — Restaurante &amp; Lounge com fotos reais dos destaques da casa, especiais, pratos do dia, pizzas, esfihas, sobremesas e drinks." />
   <meta property="og:title" content="Panelinha Carioca — Restaurante &amp; Lounge | Cardápio" />
   <meta property="og:description" content="Cardápio digital do Panelinha Carioca — Restaurante &amp; Lounge com fotos reais dos destaques da casa, especiais, pratos do dia, pizzas, esfihas, sobremesas e drinks." />
+  <meta name="referrer" content="no-referrer" />
 
   <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -625,6 +626,14 @@
           ],
         },
       };
+
+      // Congela os dados do cardápio em modo somente leitura na memória
+      function deepFreeze(obj) {
+        if (!obj || typeof obj !== 'object') return obj;
+        Object.keys(obj).forEach((key) => deepFreeze(obj[key]));
+        return Object.freeze(obj);
+      }
+      deepFreeze(MENU_DATA);
 
       // Estado da aplicação
       let activeTab = 'capa';
@@ -1312,10 +1321,15 @@
             photoModalCard.scrollTop = 0;
           }
 
-          if (item.photo) {
+          const safePhotoUrl =
+            typeof item.photo === 'string' && item.photo.startsWith('/assets/menu/')
+              ? item.photo
+              : '';
+
+          if (safePhotoUrl) {
             photoModalMedia.innerHTML = '';
             const img = document.createElement('img');
-            img.src = item.photo;
+            img.src = safePhotoUrl;
             img.alt = item.name;
             img.decoding = 'async';
             img.fetchPriority = 'high';
