@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Panelinha Carioca — Restaurante &amp; Lounge | Cardápio</title>
-  <meta name="description" content="Cardápio digital do Panelinha Carioca — Restaurante &amp; Lounge com fotos reais dos destaques da casa, especiais, pratos do dia, pizzas, esfihas, sobremesas e drinks." />
+  <meta name="description" content="Cardápio digital do Panelinha Carioca — Restaurante &amp; Lounge com fotos reais dos destaques da casa, especiais, pratos do dia, pizzas, sobremesas, bebidas e drinks." />
   <meta property="og:title" content="Panelinha Carioca — Restaurante &amp; Lounge | Cardápio" />
-  <meta property="og:description" content="Cardápio digital do Panelinha Carioca — Restaurante &amp; Lounge com fotos reais dos destaques da casa, especiais, pratos do dia, pizzas, esfihas, sobremesas e drinks." />
+  <meta property="og:description" content="Cardápio digital do Panelinha Carioca — Restaurante &amp; Lounge com fotos reais dos destaques da casa, especiais, pratos do dia, pizzas, sobremesas, bebidas e drinks." />
   <meta name="referrer" content="no-referrer" />
 
   <!-- Tailwind CSS via CDN -->
@@ -326,7 +326,7 @@
         <svg class="w-4 h-4 opacity-60 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
       </button>
       <button type="button" data-tab="p3" class="tab-btn w-full flex items-center justify-between gap-3 px-4 py-3 rounded-xl text-sm font-medium whitespace-nowrap transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-goldLight">
-        <span>Pizzas &amp; Esfihas</span>
+        <span>Pizzas</span>
         <svg class="w-4 h-4 opacity-60 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
       </button>
       <button type="button" data-tab="p4" class="tab-btn w-full flex items-center justify-between gap-3 px-4 py-3 rounded-xl text-sm font-medium whitespace-nowrap transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-goldLight">
@@ -405,7 +405,7 @@
             </svg>
             <span>Anterior</span>
           </button>
-          <span id="photo-modal-counter" class="text-xs font-medium text-gold/90 tabular-nums">1 / 14</span>
+          <span id="photo-modal-counter" class="text-xs font-medium text-gold/90 tabular-nums">1 / 17</span>
           <button
             type="button"
             id="photo-modal-next-btn"
@@ -445,9 +445,9 @@
           aperitivos: [
             { name: 'Frango à Passarinho com Fritas', price: 'R$ 39,90' },
             { name: 'Gurjão de Frango com Molho Rosé', price: 'R$ 32,90' },
-            { name: 'Gurjão de Peixe com Molho Tártaro', price: 'R$ 34,90' },
+            { name: 'Gurjão de Peixe com Molho Tártaro', id: 'gurjao-peixe-tartaro', category: 'Aperitivos', photo: '/assets/menu/gurjao-peixe-tartaro.webp?v=2', photoAspect: 'portrait-4-5', artType: 'dish', price: 'R$ 34,90', highlight: true },
             { name: 'Batata Frita Simples', price: 'R$ 21,90' },
-            { name: 'Batata Frita Carioca', desc: 'Com cheddar e bacon', price: 'R$ 32,90' },
+            { name: 'Batata Frita Carioca', id: 'batata-frita-carioca', category: 'Aperitivos', photo: '/assets/menu/batata-frita-carioca.webp?v=2', photoAspect: 'portrait-4-5', artType: 'dish', desc: 'Com cheddar e bacon', price: 'R$ 32,90', highlight: true },
             { name: 'Filé Mignon Acebolado com Batata Frita', desc: 'Ao shoyu', price: 'R$ 59,90' },
             { name: 'Aipim com Carne Seca Desfiada ao Molho Barbecue', price: 'R$ 29,90' },
             { name: 'Pastel de Camarão com Catupiry (6 un.)', price: 'R$ 29,90' },
@@ -457,12 +457,12 @@
           pratosDoDia: [
             { name: 'Frango Grelhado', desc: 'Arroz de brócolis, purê de batata e feijão', price: 'R$ 26,90' },
             { name: 'Strogonoff de Frango', desc: 'Arroz, salada verde e batata palha', price: 'R$ 30,80' },
-            { name: 'Parmegiana de Frango', desc: 'Arroz, feijão, fritas e salada verde', price: 'R$ 37,80' },
+            { name: 'Parmegiana de Frango', id: 'parmegiana-frango', category: 'Pratos do Dia', photo: '/assets/menu/parmegiana-frango.webp', artType: 'dish', desc: 'Arroz, feijão, fritas e salada verde', price: 'R$ 37,80', highlight: true },
             { name: 'Carne Assada', desc: 'Arroz, feijão e molho de carne com batata', price: 'R$ 29,90' },
             { name: 'Peixe ao Molho de Camarão', desc: 'Arroz, salada de legumes e molho de camarão', price: 'R$ 38,80' },
             { name: 'Churrasquinho Misto', id: 'churrasquinho-misto', category: 'Pratos do Dia', photo: '/assets/menu/churrasquinho-misto.webp', photoAspect: 'portrait', artType: 'grill', desc: 'Arroz, farofa e molho à campanha', price: 'R$ 29,90', highlight: true },
             { name: 'Panqueca de Carne Moída', desc: 'Arroz, feijão e salada verde', price: 'R$ 26,90' },
-            { name: 'Panqueca de Carne Seca', desc: 'Arroz, feijão e salada', price: 'R$ 29,90' },
+            { name: 'Panqueca de Carne Seca', desc: 'Arroz, feijão e salada', price: 'R$ 39,90' },
             { name: 'Panqueca de Frango', desc: 'Arroz, feijão e salada', price: 'R$ 29,90' },
             { name: 'Panqueca de Camarão', desc: 'Arroz, feijão e salada', price: 'R$ 42,90' },
             { name: 'Bife Acebolado com Fritas', id: 'bife-acebolado', category: 'Pratos do Dia', photo: '/assets/menu/bife-acebolado.webp', photoAspect: 'portrait', artType: 'grill', desc: 'Arroz, feijão e batata frita', price: 'R$ 34,80', highlight: true },
@@ -476,7 +476,6 @@
             { name: 'Risoto de Camarão', price: 'R$ 57,80' },
             { name: 'Arroz à Piamontese', desc: 'Com iscas de mignon ao molho madeira', price: 'R$ 51,80' },
             { name: 'Parmegiana de Filé Mignon', desc: 'Arroz, feijão e batata frita', price: 'R$ 61,80' },
-            { name: 'Baião de Dois', desc: 'Acompanha aipim frito', price: 'R$ 52,80' },
             { name: 'Salmão ao Molho de Maracujá', id: 'salmao-maracuja', category: 'Especiais da Casa · Para 1', photo: '/assets/menu/salmao-maracuja.webp', artType: 'dish', desc: 'Arroz de brócolis, legumes salteados e molho de maracujá', price: 'R$ 57,80', highlight: true },
             { name: 'Picanha', desc: 'Arroz, feijão tropeiro, salada verde, batata frita, farofa e molho à campanha', price: 'R$ 97,90' },
           ],
@@ -489,28 +488,23 @@
           sobremesas: [
             { name: 'Pudim de Leite', id: 'pudim-leite', category: 'Sobremesas', photo: '/assets/menu/pudim-leite.webp', photoAspect: 'portrait', artType: 'dessert', price: 'R$ 9,90', highlight: true },
             { name: 'Torta de Limão', id: 'torta-limao', category: 'Sobremesas', photo: '/assets/menu/torta-limao.webp', photoAspect: 'portrait', artType: 'dessert', price: 'R$ 18,90', highlight: true },
-            { name: 'Rabanada Recheada', price: 'R$ 10,00' },
             { name: 'Brownie com Sorvete', id: 'brownie-sorvete', category: 'Sobremesas', photo: '/assets/menu/brownie-sorvete.webp', photoAspect: 'portrait', artType: 'dessert', price: 'R$ 24,90', highlight: true },
-            { name: 'Churros com Sorvete e Doce de Leite', price: 'R$ 24,90' },
-            { name: 'Taça de Sorvete com Nutella', id: 'taca-sorvete-nutella', category: 'Sobremesas', photo: '/assets/menu/taca-sorvete-nutella.webp?v=2', photoAspect: 'portrait', artType: 'dessert', price: 'R$ 26,90', highlight: true },
+            { name: 'Taça de Sorvete com Nutella', id: 'taca-sorvete-nutella', category: 'Sobremesas', photo: '/assets/menu/taca-sorvete-nutella.webp?v=2', photoAspect: 'portrait', artType: 'dessert', price: 'R$ 29,90', highlight: true },
           ],
         },
 
         p3: {
-          title: 'Pizzas & Esfihas',
+          title: 'Pizzas',
           subtitle: 'Massa artesanal assada na hora com ingredientes selecionados',
           pizzasSalgadas: [
             { name: 'Muçarela', desc: 'Molho de tomate e muçarela', p25: '29,90', p35: '39,90' },
-            { name: 'Alho', desc: 'Muçarela, alho dourado e ervas', p25: '31,90', p35: '41,90' },
             { name: 'Calabresa com Cebola', desc: 'Calabresa fatiada com cebolas', p25: '32,90', p35: '42,90' },
-            { name: 'Calabresa', desc: 'Molho, muçarela, calabresa e cebola', p25: '32,90', p35: '42,90' },
+            { name: 'Calabresa sem Cebola', desc: 'Molho, muçarela e calabresa', p25: '32,90', p35: '42,90' },
             { name: 'Frango com Catupiry', desc: 'Frango desfiado temperado com Catupiry', p25: '39,90', p35: '49,90' },
             { name: 'Marguerita', desc: 'Molho artesanal, muçarela, tomate fresco e manjericão', p25: '34,90', p35: '44,90' },
             { name: 'Bacon com Ovos', desc: 'Molho, muçarela, bacon e ovos', p25: '35,90', p35: '45,90' },
             { name: 'Mineira', desc: 'Molho, muçarela, linguiça mineira e cebola', p25: '35,90', p35: '45,90' },
-            { name: 'Queijo Minas', desc: 'Molho, muçarela e queijo minas', p25: '36,90', p35: '46,90' },
             { name: 'Palmito', desc: 'Molho, muçarela e palmito', p25: '38,90', p35: '48,90' },
-            { name: 'Linguiça Toscana', desc: 'Molho, muçarela, linguiça toscana e queijo Qualy', p25: '38,90', p35: '48,90' },
             { name: 'Quatro Queijos', desc: 'Molho, muçarela, cheddar e Catupiry', p25: '39,90', p35: '49,90' },
             { name: 'Moda da Casa', id: 'pizza-moda-casa', category: 'Pizzas Salgadas', photo: '/assets/menu/pizza-moda-casa.webp', photoAspect: 'square', artType: 'pizza', desc: 'Molho, muçarela, calabresa, bacon, presunto e Catupiry', p25: '47,90', p35: '57,90', highlight: true },
             { name: 'Portuguesa', desc: 'Molho, muçarela, calabresa, presunto, tomate, cebola, pimentão, ovo e palmito', p25: '44,90', p35: '54,90' },
@@ -519,9 +513,7 @@
             { name: 'Camarão com Catupiry', desc: 'Camarões selecionados com Catupiry', p25: '64,90', p35: '74,90' },
           ],
           pizzasDoces: [
-            { name: 'Brigadeiro', desc: 'Creme de leite, chocolate e granulado', p25: '29,90', p35: '39,90' },
             { name: 'Mesclado', desc: 'Creme de leite, chocolate branco e chocolate preto', p25: '31,90', p35: '41,90' },
-            { name: 'Confete', desc: 'Creme de leite, chocolate branco ou preto e confete', p25: '31,90', p35: '41,90' },
             { name: 'Banana Nevada', desc: 'Creme de leite, muçarela, banana e chocolate branco', p25: '37,90', p35: '47,90' },
             { name: 'Abacaxi Nevada', desc: 'Creme de leite, muçarela, abacaxi e chocolate branco', p25: '32,90', p35: '42,90' },
             { name: 'Romeu e Julieta', desc: 'Creme de leite, muçarela, goiabada e Catupiry', p25: '39,90', p35: '49,90' },
@@ -533,14 +525,6 @@
           bordas: [
             { name: 'Borda 25 cm', price: 'R$ 12,00' },
             { name: 'Borda 35 cm', price: 'R$ 15,00' },
-          ],
-          esfihas: [
-            { name: 'Tradicional', price: 'R$ 4,99' },
-            { name: 'Camarão', price: 'R$ 6,00' },
-            { name: 'Carne Seca', price: 'R$ 6,00' },
-            { name: 'Queijo Minas', price: 'R$ 7,00' },
-            { name: 'Nutella', price: 'R$ 7,00' },
-            { name: 'Kit Kat', price: 'R$ 7,00' },
           ],
         },
 
@@ -557,21 +541,19 @@
           ],
           caipirinhas: [
             { name: 'Limão', price: 'R$ 22,90' },
-            { name: 'Morango', price: 'R$ 24,90' },
             { name: 'Abacaxi', price: 'R$ 24,90' },
             { name: 'Maracujá', price: 'R$ 24,00' },
           ],
           caipivodkas: [
             { name: 'Limão', price: 'R$ 25,90' },
-            { name: 'Morango', price: 'R$ 27,90' },
             { name: 'Abacaxi', price: 'R$ 27,90' },
             { name: 'Maracujá', price: 'R$ 25,90' },
           ],
           vinhos: [
             { name: 'Taça de Vinho', price: 'R$ 14,00' },
-            { name: 'Di Mallo', price: 'R$ 89,00' },
             { name: 'Casillero del Diablo', price: 'R$ 93,00' },
             { name: 'Pinot Grigio', price: 'R$ 99,00' },
+            { name: 'Di Mallo', price: 'R$ 89,00' },
             { name: 'Malbec Trapiche', price: 'R$ 117,00' },
             { name: 'DV Catena', price: 'R$ 297,00' },
             { name: 'Gran Enemigo', price: 'R$ 679,00' },
@@ -590,10 +572,9 @@
             { name: 'Stella Pure Gold', price: 'R$ 12,90' },
             { name: 'Amstel Long Neck', price: 'R$ 12,90' },
             { name: 'Amstel Ultra', price: 'R$ 13,90' },
-            { name: 'Kovak Ice', price: 'R$ 11,90' },
+            { name: 'Ice Kovak', price: 'R$ 11,90' },
             { name: 'Caracu', price: 'R$ 9,90' },
             { name: 'Skol Beats (Sabores)', price: 'R$ 12,99' },
-            { name: 'Petra Cerveja Preta', price: 'R$ 8,00' },
             { name: 'Praya Lager', price: 'R$ 9,00' },
           ],
           cervejasBalde: [
@@ -634,13 +615,15 @@
             { name: 'Guaraná Antarctica Zero', price: 'R$ 7,00' },
             { name: 'Guaraná 600 ml', price: 'R$ 12,00' },
             { name: 'Limoneto', price: 'R$ 7,00' },
-            { name: "FY'S Sabor Laranja", price: 'R$ 6,00' },
-            { name: "FY'S Sabor Limão Siciliano", price: 'R$ 6,00' },
             { name: 'Água com Gás', price: 'R$ 5,50' },
             { name: 'Água sem Gás', price: 'R$ 5,00' },
             { name: 'Água Tônica', price: 'R$ 7,00' },
             { name: 'H2O', price: 'R$ 6,90' },
             { name: 'Red Bull (Sabores)', price: 'R$ 14,00' },
+          ],
+          diversos: [
+            { name: 'Chicletes', price: 'R$ 1,00' },
+            { name: 'Bala Halls', price: 'R$ 4,00' },
           ],
         },
       };
@@ -794,7 +777,7 @@
       const MENU_SECTION_FLOW = [
         { id: 'p2', label: 'Especiais & Sobremesas' },
         { id: 'p1', label: 'Aperitivos & Pratos' },
-        { id: 'p3', label: 'Pizzas & Esfihas' },
+        { id: 'p3', label: 'Pizzas' },
         { id: 'p4', label: 'Bebidas & Drinks' },
       ];
 
@@ -1118,7 +1101,6 @@
         const salgadas = MENU_DATA.p3.pizzasSalgadas;
         const doces = MENU_DATA.p3.pizzasDoces;
         const bordas = MENU_DATA.p3.bordas;
-        const esfihas = MENU_DATA.p3.esfihas;
 
         return `
           <article class="menu-sheet animate-page paper-sheet rounded-2xl shadow-2xl border border-gold/40 p-5 sm:p-10">
@@ -1128,26 +1110,11 @@
               ${renderPizzaSection('Pizzas Salgadas', salgadas)}
               ${renderPizzaSection('Pizzas Doces', doces)}
 
-              ${(bordas.length || esfihas.length) ? `
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-4">
-                  ${bordas.length ? `
-                    <section class="bg-beige border border-gold/55 rounded-xl p-4">
-                      ${renderSectionTitle('Bordas Recheadas')}
-                      <div class="space-y-1">
-                        ${bordas.map(renderStandardItem).join('')}
-                      </div>
-                    </section>
-                  ` : ''}
-
-                  ${esfihas.length ? `
-                    <section class="bg-beige border border-gold/55 rounded-xl p-4">
-                      ${renderSectionTitle('Esfihas')}
-                      <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-0.5">
-                        ${esfihas.map(renderStandardItem).join('')}
-                      </div>
-                    </section>
-                  ` : ''}
-                </div>
+              ${bordas.length ? `
+                <section class="mt-4 bg-beige border border-gold/55 rounded-xl p-4 sm:p-5">
+                  ${renderSectionTitle('Bordas Recheadas')}
+                  ${renderTwoColGrid(bordas)}
+                </section>
               ` : ''}
             </div>
             ${renderPageFooter('p3')}
@@ -1167,6 +1134,7 @@
         const destilados = MENU_DATA.p4.destilados;
         const sucos = MENU_DATA.p4.sucos;
         const refrigerantes = MENU_DATA.p4.refrigerantes;
+        const diversos = MENU_DATA.p4.diversos;
 
         return `
           <article class="menu-sheet animate-page paper-sheet rounded-2xl shadow-2xl border border-gold/40 p-5 sm:p-10">
@@ -1256,9 +1224,16 @@
               ` : ''}
 
               ${refrigerantes.length ? `
-                <section>
+                <section class="${diversos.length ? 'mb-6' : ''}">
                   ${renderSectionTitle('Refrigerantes & Águas')}
                   ${renderTwoColGrid(refrigerantes)}
+                </section>
+              ` : ''}
+
+              ${diversos.length ? `
+                <section class="bg-beige border border-gold/55 rounded-xl p-4 sm:p-5">
+                  ${renderSectionTitle('Diversos')}
+                  ${renderTwoColGrid(diversos)}
                 </section>
               ` : ''}
             </div>
@@ -1327,12 +1302,14 @@
           const aspect = item.photoAspect || 'landscape';
           const isSquare = aspect === 'square';
           const isPortrait = aspect === 'portrait';
+          const isPortrait45 = aspect === 'portrait-4-5';
           photoModalMedia.classList.toggle('aspect-square', isSquare);
           photoModalMedia.classList.toggle('aspect-[3/4]', isPortrait);
-          photoModalMedia.classList.toggle('aspect-[4/3]', !isSquare && !isPortrait);
+          photoModalMedia.classList.toggle('aspect-[4/5]', isPortrait45);
+          photoModalMedia.classList.toggle('aspect-[4/3]', !isSquare && !isPortrait && !isPortrait45);
           if (photoModalCard) {
-            photoModalCard.classList.toggle('max-w-sm', isPortrait);
-            photoModalCard.classList.toggle('max-w-md', !isPortrait);
+            photoModalCard.classList.toggle('max-w-sm', isPortrait || isPortrait45);
+            photoModalCard.classList.toggle('max-w-md', !isPortrait && !isPortrait45);
             photoModalCard.scrollTop = 0;
           }
 
